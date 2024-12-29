@@ -15,3 +15,8 @@ An `error reading header` issue occurred. Unfortunately, the video must be re-do
 
 ## 某鹅通无法下载
 尝试使用油猴脚本 https://greasyfork.org/zh-CN/scripts/461963
+
+## 下载未完成/失败的文件保存在哪里?
+没启用`边下边存`功能的情况下，下载的过程数据会保存在内存中，如果下载失败或未完成，刷新页面/关闭浏览器 数据就会被浏览器自动清理。
+
+When the `Stream download` feature is not enabled, the data from the download process is stored in memory. If the download fails or is incomplete, refreshing the page or closing the browser will cause the data to be automatically cleared by the browser.

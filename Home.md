@@ -1,1 +1,5 @@
-Welcome to the cat-catch wiki!
+在线文档
+https://cat-catch.94cat.com/   
+
+Documentation
+https://cat-catch.94cat.com/
